@@ -2,7 +2,7 @@
 
 *Estudo jurisprudencial do Supremo Tribunal Federal e do Superior Tribunal de Justiça.*
 
-Lei de Recuperação Judicial e Falência anotada. Estudo jurisprudencial do Supremo Tribunal Federal e do Superior Tribunal de Justiça.
+Lei de Recuperação Judicial, Extrajudicial e Falência (Lei nº 11.101/2005, arts. 1º a 201 e dispositivos incluídos pela Lei nº 14.112/2020), anotada com jurisprudência do STF e do STJ e atos do CNJ, artigo por artigo. Edição em vade-mécum.
 
 **Autor:** Domingos José de Souza Lima Júnior
 **Data:** Realizado em 19 de dezembro de 2026
